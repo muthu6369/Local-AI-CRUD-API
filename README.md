@@ -124,3 +124,7 @@ Author
 Muthu Maheswari
 GitHub: https://github.com/muthu6369
 
+## Project Documentation
+
+[View Swagger UI Documentation (PDF)](screenshots/Local%20AI%20Powered%20CRUD%20API%20-%20Swagger%20UI.pdf)
+
